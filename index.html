@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moulya Paramesh | Technical game artist portfolio</title>
+<meta name="claude:search" content="A dark, single-page portfolio website for a technical game artist. Visitors browse environment, hard surface, game and rigging work in image grids, open any project in a large viewer, and find the artist's bio, resume and contact links. It looks like a game studio's showcase page with warm canyon tones and a sci-fi drone hero image.">
+<meta name="description" content="Portfolio of Moulya Paramesh, technical game artist and 3D generalist: Unreal Engine 5 environments, hard surface models and game work.">
+<meta property="og:title" content="Moulya Paramesh | Technical game artist portfolio">
+<meta property="og:description" content="Unreal Engine 5 environments, hard surface models and game work.">
+<meta property="og:image" content="images/scythewing/1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314110f'/%3E%3Cpath d='M32 10 50 54H40l-8-21-8 21H14z' fill='%23e07a4b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="live">
+
+<header class="top">
+  <a class="brand" href="#top">Moulya Paramesh</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#environment">Environment</a>
+    <a href="#hard-surface">Hard surface</a>
+    <a href="#games">Games</a>
+    <a href="#rigging">Rigging &amp; tech art</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="images/scythewing/1.jpg" alt="Scythewing, an alien interceptor drone with scythe-shaped wings, rendered in Unreal Engine 5">
+    <div class="hero-text">
+      <h1>Moulya Paramesh</h1>
+      <p class="role">Technical game artist and 3D generalist</p>
+      <p class="lede">Hard surface models and real-time environments, built in Maya and Blender and lit in Unreal Engine 5.</p>
+      <ul class="facts">
+        <li><b>6+</b> years in games</li>
+        <li><b>UE5 · Unity</b> real-time</li>
+        <li><b>Maya · Blender</b> modeling</li>
+      </ul>
+      <div class="ctas">
+        <a class="btn primary" href="#environment">Environments</a>
+        <a class="btn" href="#hard-surface">Hard surface</a>
+        <a class="btn" href="#games">Games</a>
+        <a class="btn" href="#rigging">Rigging &amp; tech art</a>
+      </div>
+    </div>
+    <p class="hero-cap">Scythewing · Unreal Engine 5</p>
+  </section>
+
+  <section class="band" id="environment">
+    <div class="sec-head">
+      <h2>Environment and lighting</h2>
+      <p>Real-time scenes and lighting studies in Unreal Engine 5, plus offline renders.</p>
+    </div>
+    <div class="grid feature" data-group="environment"></div>
+  </section>
+
+  <section class="band" id="hard-surface">
+    <div class="sec-head">
+      <h2>Hard surface</h2>
+      <p>Vehicles and props, from concept to textured asset.</p>
+    </div>
+    <div class="grid" data-group="hard-surface"></div>
+  </section>
+
+  <section class="band" id="games">
+    <div class="sec-head">
+      <h2>Games and interactive</h2>
+      <p>Characters, gameplay and trailers from game projects.</p>
+    </div>
+    <div class="grid" data-group="games"></div>
+  </section>
+
+  <section class="band rig" id="rigging" data-section="rigging">
+    <div class="sec-head">
+      <h2>Rigging and technical art</h2>
+      <p>Rigs, tools and engine logic. New pieces land here as they're finished.</p>
+    </div>
+    <div class="grid" data-group="rigging"></div>
+  </section>
+
+  <section class="band" id="other">
+    <div class="sec-head">
+      <h2>Other work</h2>
+    </div>
+    <div class="grid small" data-group="other"></div>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="about-text">
+      <h2>About</h2>
+      <!-- PLACEHOLDER: rewrite this bio in your own words. -->
+      <p>I'm a technical game artist and 3D generalist with over six years of experience. My focus is hard surface and environment art: I model in Maya and Blender, texture in Substance, and build, light and render scenes in Unreal Engine 5. I'm now growing into rigging and technical art.</p>
+      <p class="todo" data-placeholder>Add: the studios or titles you can name, where you're based, and the kind of role you're looking for.</p>
+      <a class="btn" id="resume-link" href="resume.pdf">Download resume (PDF)</a>
+    </div>
+    <div class="tools">
+      <h3>Tools</h3>
+      <ul class="chips">
+        <li>Maya</li><li>Blender</li><li>Unreal Engine 5</li><li>Unity</li><li>Substance 3D Painter</li><li>Substance 3D Designer</li><li>ZBrush</li><li>Marmoset Toolbag</li><li>Photoshop</li><li>After Effects</li><li>Nuke</li>
+      </ul>
+      <h3>Open to</h3>
+      <ul class="chips">
+        <li>Full-time</li><li>Contract</li><li>Freelance</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <h2>Let's talk</h2>
+    <p>The quickest way to reach me is below.</p>
+    <ul class="links" id="contact-links"></ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="year"></span> Moulya Paramesh. All artwork is my own unless noted on the project.</p>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <div class="v-inner">
+    <button class="v-close" id="v-close" aria-label="Close">×</button>
+    <img id="v-img" alt="">
+    <div class="v-body">
+      <p class="v-tag" id="v-tag"></p>
+      <h3 id="v-title"></h3>
+      <p id="v-desc"></p>
+      <p class="v-tools" id="v-tools"></p>
+      <a class="btn primary" id="v-link" href="#">View full project on ArtStation</a>
+    </div>
+    <button class="v-nav prev" id="v-prev" aria-label="Previous project">‹</button>
+    <button class="v-nav next" id="v-next" aria-label="Next project">›</button>
+  </div>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>
