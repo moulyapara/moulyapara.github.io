@@ -3,15 +3,16 @@
 VOICE: a game studio's showcase page: confident, atmospheric, quiet type, the art does the talking.
 IDEA: an asset viewer. Each project is a framed render you open into a full viewer.
 PICTURE: the Scythewing drone render fills the first screen, name set over its dark side.
-COLOUR and TYPE: canyon-dark ground, terracotta from the canyon, pale teal from the airship's hex wings. Chakra Petch titles, Inter body.
+COLOUR and TYPE: sci-fi, cool dark. Near-black blue ground, cyan accent, thin lines and sharp corners. Chakra Petch titles, JetBrains Mono labels, Inter body.
 LAYOUT: full-bleed hero, then one band per discipline with a grid of renders, about, contact.
 */
 :root{
   color-scheme:dark;
-  --bg:#14110f; --bg2:#1c1815; --line:#2e2824;
-  --ink:#f1ebe5; --muted:#b4a89d;
-  --clay:#e07a4b; --teal:#7fd9cf;
-  --r:10px;
+  --bg:#0a0d12; --bg2:#111821; --line:#1e2a37;
+  --ink:#e4eef5; --muted:#8da1b2;
+  --clay:#2fd4f0; --teal:#8fdcff;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r:4px;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -25,7 +26,7 @@ h3{font-size:20px}
 
 /* header */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:24px;flex-wrap:wrap;
-  padding:12px max(5vw,16px);background:rgba(20,17,15,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  padding:12px max(5vw,16px);background:rgba(10,13,18,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .brand{font:600 22px "Chakra Petch",sans-serif;text-decoration:none;color:var(--clay)}
 .nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
 .nav a{text-decoration:none;color:var(--muted);font-size:15px;padding:8px 0}
@@ -34,11 +35,11 @@ h3{font-size:20px}
 
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;overflow:hidden;
-  background:#3a2c22}
+  background:#0f1a24}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
 .hero::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(20,17,15,.94) 0%,rgba(20,17,15,.7) 38%,rgba(20,17,15,0) 70%),
-             linear-gradient(0deg,var(--bg) 0%,rgba(20,17,15,0) 30%)}
+  background:linear-gradient(90deg,rgba(10,13,18,.94) 0%,rgba(10,13,18,.7) 38%,rgba(10,13,18,0) 70%),
+             linear-gradient(0deg,var(--bg) 0%,rgba(10,13,18,0) 30%)}
 .hero-text{position:relative;z-index:1;padding:clamp(28px,6vw,80px) max(5vw,16px);max-width:640px}
 .kicker{margin:0 0 6px;color:var(--teal);font-weight:500}
 .hero h1{font-size:clamp(44px,7.4vw,96px);letter-spacing:-.01em}
@@ -51,16 +52,16 @@ h3{font-size:20px}
 @media (max-width:600px){
   .hero{min-height:auto;display:block}
   .hero-img{position:relative;height:52vw;min-height:220px}
-  .hero::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(20,17,15,0) 40%);height:52vw;min-height:220px}
+  .hero::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(10,13,18,0) 40%);height:52vw;min-height:220px}
   .hero-text{padding-top:8px}
   .hero-cap{top:12px;bottom:auto}
 }
 
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:3px;border:1px solid var(--line);
   background:var(--bg2);text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer}
 .btn:hover{border-color:var(--muted)}
-.btn.primary{background:var(--clay);border-color:var(--clay);color:#1a0f09}
-.btn.primary:hover{background:#ec8b5d}
+.btn.primary{background:var(--clay);border-color:var(--clay);color:#041218}
+.btn.primary:hover{background:#6be3f6;border-color:#6be3f6}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
 /* sections */
@@ -84,12 +85,12 @@ h3{font-size:20px}
 .card .meta{padding:10px 2px 0}
 .card .t{font-weight:600;font-size:16px;line-height:1.3}
 .card .s{color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.badge{position:absolute;left:10px;top:10px;padding:3px 9px;border-radius:999px;background:rgba(20,17,15,.8);font-size:13px;color:var(--teal)}
+.badge{position:absolute;left:10px;top:10px;padding:3px 9px;border-radius:3px;background:rgba(10,13,18,.82);font-size:13px;color:var(--teal)}
 
 /* rigging placeholders */
 .card.wip{cursor:default}
-.card.wip .thumb{display:grid;place-items:center;border:1px dashed #5a4e45;background:
-  repeating-linear-gradient(135deg,#1c1815 0 12px,#191512 12px 24px)}
+.card.wip .thumb{display:grid;place-items:center;border:1px dashed #2f4152;background:
+  repeating-linear-gradient(135deg,#111821 0 12px,#0e141c 12px 24px)}
 .card.wip .thumb span{font:600 15px "Chakra Petch",sans-serif;color:var(--muted)}
 
 /* about */
@@ -98,7 +99,7 @@ h3{font-size:20px}
 .about-text p{max-width:62ch}
 .about h3{font-size:17px;margin:0 0 10px;color:var(--muted)}
 .chips{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:var(--bg2)}
+.chips li{padding:6px 12px;border:1px solid var(--line);border-radius:3px;font-size:14px;background:var(--bg2)}
 .todo{border-left:3px solid var(--clay);padding:6px 12px;color:var(--muted);background:var(--bg2);border-radius:0 6px 6px 0}
 
 /* contact */
@@ -115,16 +116,16 @@ body.live [data-placeholder],body.live .card.wip,body.live .is-placeholder{displ
 
 /* viewer */
 .viewer{border:0;padding:0;background:transparent;color:var(--ink);max-width:min(1100px,94vw);width:100%;max-height:92vh}
-.viewer::backdrop{background:rgba(8,7,6,.88)}
-.v-inner{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:auto;max-height:92vh}
-#v-img{width:100%;max-height:64vh;object-fit:contain;background:#0d0b0a}
+.viewer::backdrop{background:rgba(3,6,10,.9)}
+.v-inner{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:6px;overflow:auto;max-height:92vh}
+#v-img{width:100%;max-height:64vh;object-fit:contain;background:#05080c}
 .v-body{padding:20px 24px 26px}
 .v-body h3{font-size:clamp(22px,2.6vw,30px);margin:4px 0 10px}
 .v-body p{margin:0 0 12px;max-width:70ch}
 .v-tag{color:var(--teal);font-size:14px}
 .v-tools{color:var(--muted);font-size:14px}
 .v-close,.v-nav{position:absolute;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
-  background:rgba(20,17,15,.85);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+  background:rgba(10,13,18,.85);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
 .v-close{top:10px;right:10px}
 .v-nav{top:calc(32vh - 22px)}
 .v-nav.prev{left:10px}.v-nav.next{right:10px}
@@ -141,20 +142,20 @@ body.live [data-placeholder],body.live .card.wip,body.live .is-placeholder{displ
 .p-facts dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
 .p-facts dd{margin:0;font-size:15px}
 .p-media h2,.p-break h2{font-family:"Chakra Petch",sans-serif;font-weight:600;font-size:24px;margin:0 0 14px}
-.video{position:relative;aspect-ratio:16/9;width:100%;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line);margin-bottom:22px}
+.video{position:relative;aspect-ratio:16/9;width:100%;border-radius:6px;overflow:hidden;background:#000;border:1px solid var(--line);margin-bottom:22px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .slot{display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;
-  border:1px dashed #5a4d43;border-radius:12px;background:repeating-linear-gradient(45deg,#1a1613 0 12px,#1d1916 12px 24px);
+  border:1px dashed #2f4152;border-radius:6px;background:repeating-linear-gradient(45deg,#0e141c 0 12px,#111821 12px 24px);
   color:var(--muted);font-size:14px;line-height:1.5;min-height:180px}
-.video.slot{background:repeating-linear-gradient(45deg,#1a1613 0 12px,#1d1916 12px 24px)}
+.video.slot{background:repeating-linear-gradient(45deg,#0e141c 0 12px,#111821 12px 24px)}
 .shots{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
 .shot{margin:0}
 .shot:first-child{grid-column:1/-1}
-.shot img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:var(--bg2)}
+.shot img{width:100%;display:block;border-radius:6px;border:1px solid var(--line);background:var(--bg2)}
 .shot .slot{aspect-ratio:16/9;min-height:0}
 .shot figcaption{color:var(--muted);font-size:13px;margin-top:6px}
 .p-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.p-cols>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px}
+.p-cols>div{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:16px}
 .p-cols h3{margin:0 0 8px;font-size:16px}
 .p-next{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
 .small-link{color:var(--muted);font-size:14px}
@@ -175,7 +176,7 @@ body.live .shot.missing{display:none}
 .video.yt:hover img,.video.yt:focus-visible img{opacity:1}
 .yt-play{position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;background:rgba(0,0,0,.6);border:2px solid #fff}
 .yt-play::after{content:"";position:absolute;left:31px;top:22px;border-style:solid;border-width:17px 0 17px 26px;border-color:transparent transparent transparent #fff}
-.yt-label{position:absolute;left:16px;bottom:14px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.65);color:#fff;font-size:14px}
+.yt-label{position:absolute;left:16px;bottom:14px;padding:4px 10px;border-radius:3px;background:rgba(0,0,0,.65);color:#fff;font-size:14px}
 .video.yt + .yt-link{margin:-12px 0 22px}
 .p-media .yt-link{margin:-12px 0 22px}
 a.video{display:block;color:inherit;text-decoration:none}
@@ -188,3 +189,40 @@ a.video{display:block;color:inherit;text-decoration:none}
   .hero .ctas{display:grid;grid-template-columns:1fr 1fr;max-width:420px}
   .hero .ctas .btn{justify-content:center;padding:0 12px}
 }
+
+/* ---------- sci-fi layer ---------- */
+body{background:
+  linear-gradient(rgba(47,212,240,.025) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,rgba(47,212,240,.025) 1px,transparent 1px) 0 0/48px 48px,
+  var(--bg)}
+.kicker,.p-tag,.v-tag,.badge,.back,.p-facts dt,.facts,.yt-label,.shot figcaption,.card .s,.hero-cap{font-family:var(--mono);letter-spacing:.04em}
+.kicker{text-transform:uppercase;font-size:13px;letter-spacing:.18em;color:var(--clay)}
+.kicker::before{content:"// ";opacity:.6}
+.p-tag{text-transform:uppercase;font-size:13px;letter-spacing:.12em}
+.brand{letter-spacing:.06em;text-transform:uppercase}
+.nav a{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.1em}
+h2{text-transform:uppercase;letter-spacing:.03em}
+.sec-head h2::before{content:"";display:inline-block;width:10px;height:10px;margin-right:12px;background:var(--clay);
+  clip-path:polygon(0 0,100% 0,100% 100%);vertical-align:.12em}
+.btn{font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;font-size:13px;
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.btn:hover{border-color:var(--clay);color:var(--clay)}
+.btn.primary:hover{color:#041218}
+/* corner brackets on renders */
+.thumb::before,.thumb::after{content:"";position:absolute;z-index:2;width:14px;height:14px;pointer-events:none;transition:border-color .2s}
+.thumb::before{left:6px;top:6px;border-left:1px solid var(--clay);border-top:1px solid var(--clay)}
+.thumb::after{right:6px;bottom:6px;border-right:1px solid var(--clay);border-bottom:1px solid var(--clay)}
+.card:hover .thumb,.card:focus-visible .thumb{border-color:var(--clay)}
+.card .t{font-family:"Chakra Petch",Inter,sans-serif;font-size:17px}
+.badge{left:auto;right:10px;font-size:11px;text-transform:uppercase;border:1px solid rgba(143,220,255,.35)}
+.p-facts div{border-left:2px solid var(--clay)}
+.yt-play{border-color:var(--clay);background:rgba(4,18,24,.6)}
+.yt-play::after{border-color:transparent transparent transparent var(--clay)}
+.todo{border-left-color:var(--clay)}
+::selection{background:var(--clay);color:#041218}
+
+/* menu: clear gaps between links, tighter spaces inside a link */
+.nav{gap:4px 34px}
+.nav a{letter-spacing:.06em;word-spacing:-.3em;position:relative}
+.nav a+a::before{content:"";position:absolute;left:-18px;top:50%;width:3px;height:3px;margin-top:-1px;background:var(--line);transform:rotate(45deg)}
+@media (max-width:760px){.nav{gap:4px 26px}.nav a+a::before{left:-14px}}
